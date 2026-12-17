@@ -1,5 +1,7 @@
 # BNB Disclosure Gate
 
+[Live app](https://hampaci.github.io/bnb-disclosure-gate/) · [Guided demo](https://hampaci.github.io/bnb-disclosure-gate/demo.html) · [Captioned three-minute pitch](https://hampaci.github.io/bnb-disclosure-gate/demo-pitch.mp4) · [Public source](https://github.com/hampaci/bnb-disclosure-gate)
+
 Disclosure Gate previews whether a proposed confidential payment cohort total, combined with releases already visible to the same audience, would mathematically isolate any of four fixed payment slots. The preview uses exact rational linear algebra and does not need plaintext amounts.
 
 This is a research prototype and testnet demo. It is not a general privacy guarantee, a production policy engine, or a claim that any existing project has a vulnerability.
@@ -46,7 +48,7 @@ node probe-chain.mjs
 npm start
 ```
 
-The test evidence records 65 EVM comparison vectors plus two invalid-mask rejections, and five core test groups. The core suite compares all 32,768 possible prior subsets of the 15 nonempty masks against each of 15 proposed masks (491,520 combinations) with an independent row-rank check, then verifies exact witnesses. DOM interaction tests cover the triangle, alternative, real-history imports, exports, stale-input invalidation, malformed input, rejected plaintext fields, redundant totals and reset. Visual browser layout has not yet been checked. These are synthetic inputs only; no external contracts or user payment amounts are tested.
+The test evidence records 65 EVM comparison vectors plus two invalid-mask rejections, and five core test groups. The core suite compares all 32,768 possible prior subsets of the 15 nonempty masks against each of 15 proposed masks (491,520 combinations) with an independent row-rank check, then verifies exact witnesses. DOM interaction tests cover the triangle, alternative, real-history imports, exports, stale-input invalidation, malformed input, rejected plaintext fields, redundant totals and reset. Desktop browser interaction checks and a 390px mobile overflow check passed, including the live verifier. The pitch is a silent, captioned 2:59.6 walkthrough of the actual app. These are synthetic inputs only; no external contracts or user payment amounts are tested.
 
 For real-history review, paste only `{"history":[{"mask":3,"scope":"public"},{"mask":6,"scope":"public"}],"mask":5,"scope":"public"}` into the app. It accepts no amounts or keys and exports the masks, witnesses and assumptions. The browser currently supports public scope only; recipient-group analysis is available through the core JavaScript API described above. All slots must refer to the same fixed payments throughout the supplied history.
 

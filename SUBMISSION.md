@@ -22,11 +22,11 @@ Contract: [`0x905de015D8D91aa1fa7a8bCB65ef006f99c7B6e8`](https://testnet.bscscan
 The browser's live check independently matched the current three-release history and all six receipt statuses against RPC, and verified the signed decryption proof through the configured KMS verifier (`eth_call`). It returned 110/100/120 for the recorded handles; tampered cleartext and a wrong network were rejected. Current chain history is AB, BC, CD, so a new AC proposal would now isolate all four slots in the exact-sum model. The AB/BC/AC teaching example demonstrates isolation of A, B and C at the point before CD was released. See [live-verification.json](live-verification.json). This verifies saved public evidence, not fresh encryption or a new on-chain transaction.
 
 **Run the project**  
-With Node.js, run `npm install`, `node compile.mjs`, `node --test core.test.js`, `node evm-test.mjs`, then `npm start` and open `http://localhost:4184`. For the recorded testnet workflow, see README instructions for `npm run demo`; a fresh deployment requires free faucet tBNB. Never purchase real BNB for this demo. The online project source and hosted demo links below are planned and have not been verified or published.
+With Node.js, run `npm install`, `node compile.mjs`, `node --test core.test.js`, `node evm-test.mjs`, then `npm start` and open `http://localhost:4184`. For the recorded testnet workflow, see README instructions for `npm run demo`; a fresh deployment requires free faucet tBNB. Never purchase real BNB for this demo. Public source, app, and a captioned three-minute walkthrough are linked below.
 
-- Planned source: https://github.com/hampaci/bnb-disclosure-gate/
-- Planned hosted demo: https://hampaci.github.io/bnb-disclosure-gate/
-- Planned walkthrough video: https://hampaci.github.io/bnb-disclosure-gate/demo-pitch.mp4
+- Source: https://github.com/hampaci/bnb-disclosure-gate/
+- Hosted demo: https://hampaci.github.io/bnb-disclosure-gate/
+- Three-minute walkthrough: https://hampaci.github.io/bnb-disclosure-gate/demo-pitch.mp4
 
 **AI assistance and license**  
 AI assistance was used to research, draft, implement, and review project materials and code. Project code is licensed under the BSD 3-Clause Clear License; dependencies retain their own licenses and terms.
