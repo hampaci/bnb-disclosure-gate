@@ -1,5 +1,7 @@
 # BNB Disclosure Gate
 
+[Judge guide: criteria, disclosure map and production milestones](EVALUATION.md) · [Reproducible checks](https://github.com/hampaci/bnb-disclosure-gate/actions/workflows/checks.yml)
+
 [Live app](https://hampaci.github.io/bnb-disclosure-gate/) · [Guided demo](https://hampaci.github.io/bnb-disclosure-gate/demo.html) · [Captioned three-minute pitch](https://hampaci.github.io/bnb-disclosure-gate/demo-pitch.mp4) · [Public source](https://github.com/hampaci/bnb-disclosure-gate)
 
 Disclosure Gate previews whether a proposed confidential payment cohort total, combined with releases already visible to the same audience, would mathematically isolate any of four fixed payment slots. The preview uses exact rational linear algebra and does not need plaintext amounts.
