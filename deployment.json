@@ -1,0 +1,8 @@
+{
+  "chainId": 97,
+  "contractAddress": "0x905de015D8D91aa1fa7a8bCB65ef006f99c7B6e8",
+  "deployer": "0x51A3879CD3b61053Ed3Ef2a6496Dc7887B2b0c9E",
+  "deployTransactionHash": "0xc87c97244c7925ef613b28c3eb0ae5a1537108386049d496d10be1659ca47923",
+  "createdAt": "2026-12-17T03:02:12.770Z",
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang"
+}

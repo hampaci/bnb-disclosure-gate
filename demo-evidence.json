@@ -1,0 +1,101 @@
+{
+  "createdAt": "2026-12-17T03:05:16.108Z",
+  "chainId": 97,
+  "contractAddress": "0x905de015D8D91aa1fa7a8bCB65ef006f99c7B6e8",
+  "transactions": [
+    {
+      "label": "Deploy DisclosureGate",
+      "hash": "0xc87c97244c7925ef613b28c3eb0ae5a1537108386049d496d10be1659ca47923",
+      "successful": true,
+      "gasUsed": "1173239",
+      "feeWei": "117323900000000",
+      "blockNumber": 148927106,
+      "explorer": "https://testnet.bscscan.com/tx/0xc87c97244c7925ef613b28c3eb0ae5a1537108386049d496d10be1659ca47923"
+    },
+    {
+      "label": "Initialize four encrypted amounts",
+      "hash": "0xdeb800a54fcf7b0f306d018b87f999dc32092086b775cae2cdcfbb0b23925148",
+      "successful": true,
+      "gasUsed": "582394",
+      "feeWei": "58239400000000",
+      "blockNumber": 148927149,
+      "explorer": "https://testnet.bscscan.com/tx/0xdeb800a54fcf7b0f306d018b87f999dc32092086b775cae2cdcfbb0b23925148"
+    },
+    {
+      "label": "Release AB",
+      "hash": "0x14e78e60943c8caec02ab7f47d611a53a6357fb884ddc5c9fb29f4155663dcff",
+      "successful": true,
+      "gasUsed": "337198",
+      "feeWei": "33719800000000",
+      "blockNumber": 148927161,
+      "explorer": "https://testnet.bscscan.com/tx/0x14e78e60943c8caec02ab7f47d611a53a6357fb884ddc5c9fb29f4155663dcff"
+    },
+    {
+      "label": "Release BC",
+      "hash": "0x56c177a61b5e5a430ea40258b077991cf3cb4f373fa6acb7a88c3aef48845128",
+      "successful": true,
+      "gasUsed": "276641",
+      "feeWei": "27664100000000",
+      "blockNumber": 148927174,
+      "explorer": "https://testnet.bscscan.com/tx/0x56c177a61b5e5a430ea40258b077991cf3cb4f373fa6acb7a88c3aef48845128"
+    },
+    {
+      "label": "Reject AC after AB and BC",
+      "hash": "0x537ed5d68448303a5453a6c6feb6edeecf315f652d0c547d08271462dd49ffb3",
+      "successful": false,
+      "gasUsed": "64800",
+      "feeWei": "6480000000000",
+      "blockNumber": 148927187,
+      "explorer": "https://testnet.bscscan.com/tx/0x537ed5d68448303a5453a6c6feb6edeecf315f652d0c547d08271462dd49ffb3"
+    },
+    {
+      "label": "Release CD",
+      "hash": "0xb2da35edb8ef6eec4247be99a35d1131e38ac38bca41947134c44af10adff90d",
+      "successful": true,
+      "gasUsed": "284519",
+      "feeWei": "28451900000000",
+      "blockNumber": 148927199,
+      "explorer": "https://testnet.bscscan.com/tx/0xb2da35edb8ef6eec4247be99a35d1131e38ac38bca41947134c44af10adff90d"
+    }
+  ],
+  "publicDecryptions": [
+    {
+      "mask": 3,
+      "handle": "0xad4a9fe9392d5db2ab9cbd8b081f608db95a978adfff00000000000000610600",
+      "value": "110"
+    },
+    {
+      "mask": 6,
+      "handle": "0x81a907c34d22453a8046f2efcaa5f934278af02815ff00000000000000610600",
+      "value": "100"
+    },
+    {
+      "mask": 12,
+      "handle": "0x6e8597ffc1a0f8d8c89c7c9dd2132305ca08690a42ff00000000000000610600",
+      "value": "120"
+    }
+  ],
+  "privacyChecks": {
+    "leafPublicDecryptFlags": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "aggregatePublicDecryptFlags": [
+      true,
+      true,
+      true
+    ],
+    "staticCallRejections": [
+      "OnlyOwner",
+      "AlreadyInitialized",
+      "RedundantDisclosure"
+    ],
+    "extraStaticCallFeesWei": "0"
+  },
+  "totalFeeWei": "271879100000000",
+  "totalFeeTBNB": "0.0002718791",
+  "realFundsSpentUSD": 0,
+  "scope": "Own synthetic values only. Faucet-funded BSC testnet, not mainnet. No real payment transfers."
+}

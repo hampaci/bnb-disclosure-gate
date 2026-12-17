@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disclosure Gate — demo walkthrough</title>
+  <style>
+    body{font:16px/1.55 system-ui,sans-serif;max-width:780px;margin:3rem auto;padding:0 1rem;color:#17212b;background:#f7f9fb}
+    h1,h2{line-height:1.2} section{background:white;border:1px solid #dce3e9;border-radius:12px;padding:1rem 1.25rem;margin:1rem 0}
+    code{background:#edf1f5;padding:.12rem .3rem;border-radius:4px} a{color:#075eaa} .note{color:#4b5966}
+  </style>
+</head>
+<body>
+  <h1>Disclosure Gate</h1>
+  <p>A guided demo of history-aware checks for exact additive payment cohort totals.</p>
+  <p><a href="https://hampaci.github.io/bnb-disclosure-gate/">Planned hosted app</a> · <a href="https://github.com/hampaci/bnb-disclosure-gate">Planned source repository</a> · <a href="https://hampaci.github.io/bnb-disclosure-gate/demo-pitch.mp4">Planned walkthrough video</a></p>
+  <p><a href="./#live-verification">Open the app's Live chain verify section</a> (when using the local app, follow its Live chain verify control).</p>
+  <p class="note">These online URLs are planned and have not been verified or published.</p>
+
+  <section>
+    <h2>1. Show the overlap</h2>
+    <p>Use four slots A–D and a minimum cohort size of two. Enter public history masks <code>3</code> (AB) and <code>6</code> (BC), then propose mask <code>5</code> (AC). Every cohort still contains two slots, but the history-aware check shows that the new total completes exact equations for A, B, and C.</p>
+    <p>For A: <code>A = (AB − BC + AC) / 2</code>. Choose CD (mask <code>12</code>) instead to show an allowed aggregate that does not create an individual-slot witness under the modeled history.</p>
+  </section>
+
+  <section>
+    <h2>2. Explain the synthetic chain fixture</h2>
+    <p>Recorded fixture inputs were labeled synthetic values A=40, B=70, C=30, D=90. They are demonstration-only, not user payment data. The BSC chain-97 contract <a href="https://testnet.bscscan.com/address/0x905de015D8D91aa1fa7a8bCB65ef006f99c7B6e8">0x905de015D8D91aa1fa7a8bCB65ef006f99c7B6e8</a> was initialized with encrypted values using the Zama relayer path.</p>
+    <p>On-chain story: AB and BC released and decrypted to 110 and 100; attempted AC reverted after those releases; CD released and decrypted to 120. There were six recorded transactions total, one failed as expected. Input leaf handles have public-decryption ACL false; approved aggregate handles have it true. Total faucet-funded test fees, including the failed AC transaction, were 0.0002718791 tBNB.</p>
+    <p><a href="https://testnet.bscscan.com/tx/0x537ed5d68448303a5453a6c6feb6edeecf315f652d0c547d08271462dd49ffb3">View rejected AC transaction</a> · <a href="demo-evidence.json">Recorded evidence</a></p>
+  </section>
+
+  <section>
+    <h2>3. Verify current public chain evidence</h2>
+    <p>In the app, use <strong>Live chain verify</strong>. It makes wallet- and gas-free read-only RPC calls to BSC chain 97, checks the deployed contract and its current releases, compares all six transaction receipts with the saved record, and verifies the recorded Zama decryption proof against the live KMS verifier via <code>eth_call</code>. In the checked result, proof values 110/100/120 matched the recorded output handles; tampered cleartext and a wrong network were rejected.</p>
+    <p>The verified current history is AB (mask 3), BC (6), and CD (12). Proposing AC (5) now would isolate all four slots in the exact-sum model. The AB/BC/AC teaching example above isolates three slots and describes the state before CD was released. The verifier checks saved public evidence; it does not create new encryptions, request signatures, send transactions, or alter chain state.</p>
+  </section>
+
+  <section>
+    <h2>4. Be clear about the boundary</h2>
+    <p>The local browser preview is a read-only rehearsal interface. It accepts masks and scope labels, not amounts or keys, and it does not send transactions. Live verification reads public chain state and validates saved proof; fresh encryption and releases are a separate scripted CLI run on testnet.</p>
+    <p>This prototype models four fixed slots, exact additive totals, complete known history, and configured recipient scopes. It does not model outside facts, unrecorded releases, nonlinear calculations, changed membership, noise, or all recipient collusion. It makes no general privacy guarantee or adoption claim.</p>
+  </section>
+</body>
+</html>

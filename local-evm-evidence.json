@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-17T03:02:29.021Z",
+  "network": "local EVM only",
+  "chainId": 31337,
+  "cases": 65,
+  "invalidMaskRejections": 2,
+  "contract": "GateHarness",
+  "reference": "Exact rational JavaScript analyzer; core suite independently compares integer determinant ranks.",
+  "realFundsSpentUSD": 0
+}

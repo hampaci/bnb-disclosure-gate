@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <title>Disclosure Gate · Release rehearsal</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Disclosure Gate home"><span class="brand-mark">D</span> DISCLOSURE GATE</a>
+    <span class="network-pill"><i></i><span id="network-label">Local rehearsal</span></span>
+  </header>
+  <nav style="max-width:1180px;margin:12px auto;padding:0 24px"><a href="./demo.html">Demo and chain evidence</a> · <a href="https://github.com/hampaci/bnb-disclosure-gate">Source</a></nav>
+  <main>
+    <section class="intro">
+      <div class="eyebrow">PRIVATE DATA · PUBLIC RELEASES</div>
+      <h1>Check the sum<br>before it ships.</h1>
+      <p class="lead">A release can meet a minimum cohort size and still reveal one person’s value when combined with earlier releases. Rehearse your release history before publishing.</p>
+    </section>
+
+    <section class="workspace" aria-label="Disclosure rehearsal">
+      <div class="panel cohort-panel">
+        <div class="panel-heading">
+          <div><div class="eyebrow">01 / RELEASE HISTORY</div><h2>Choose a cohort</h2></div>
+          <button id="reset-button" class="quiet-button" type="button">Reset</button>
+        </div>
+        <div class="cohort-grid" id="cohort-grid" aria-label="Public cohorts"></div>
+        <div class="cohort-footer"><span id="selection-count">0 selected</span><button id="add-button" class="primary-button" type="button">Add release <span aria-hidden="true">↗</span></button></div>
+        <div class="import-box">
+          <label for="history-json">Review an existing public release history</label>
+          <p id="history-json-help">Paste a JSON history and proposed cohort mask. This checks only fixed public cohort membership; it does not need or accept plaintext amounts.</p>
+          <textarea id="history-json" spellcheck="false" aria-describedby="history-json-help" placeholder='{"history":[{"mask":3,"scope":"public"},{"mask":6,"scope":"public"}],"mask":5,"scope":"public"}'></textarea>
+          <div class="import-actions"><span id="import-message" role="status">Public scope only · no keys or amounts</span><button id="import-button" class="secondary-button" type="button">Review history</button></div>
+        </div>
+        <div class="history-title"><span>Published history</span><span id="history-count">0 releases</span></div>
+        <ol id="history-list" class="history-list"></ol>
+        <div id="empty-history" class="empty-state">No releases recorded yet. Select at least two people to rehearse one.</div>
+      </div>
+
+      <aside class="panel result-panel">
+        <div class="eyebrow">02 / PRE-SEND CHECK</div>
+        <h2 id="result-title">Pick a cohort to begin</h2>
+        <p id="result-summary" class="result-summary">The checker tests whether your public sums, taken together, can isolate any individual contribution.</p>
+        <div class="result-divider"></div>
+        <div class="metric-row"><span>Naive minimum size</span><strong id="naive-result">—</strong></div>
+        <div class="metric-row"><span>History-aware check</span><strong id="history-result">Waiting</strong></div>
+        <div id="witness-box" class="witness-box" hidden>
+          <div class="witness-label">ISOLATION WITNESS</div>
+          <p id="witness-text"></p>
+        </div>
+        <button id="safe-alternative" class="safe-alternative" type="button" hidden>Try C + D instead <span aria-hidden="true">→</span></button>
+        <button id="publish-button" class="primary-button publish-button" type="button" disabled><span id="publish-label">Record in rehearsal</span><span aria-hidden="true">↗</span></button>
+        <button id="export-button" class="export-button" type="button" disabled>Export review JSON ↓</button>
+        <p class="microcopy">This rehearsal assumes fixed cohort membership and linear sums. It cannot account for outside knowledge or prevent recipients from sharing data.</p>
+      </aside>
+    </section>
+
+    <section class="demo-strip">
+      <div class="demo-copy"><span class="demo-icon">i</span><div><strong id="mode-title">Illustrative teaching values</strong><p id="data-note">A 4-person example demonstrates differencing. Values are synthetic and are not FHE ciphertexts.</p></div></div>
+      <button id="demo-button" class="text-button" type="button">Load triangle example <span aria-hidden="true">→</span></button>
+    </section>
+
+    <section class="chain-status" id="chain-status" aria-live="polite">
+      <span class="status-dot"></span><div><strong id="chain-title">Checking recorded BSC testnet evidence…</strong><p id="chain-description">The rehearsal runs locally. Deployment records load separately below.</p><a id="chain-tx-link" href="#" target="_blank" rel="noreferrer" hidden>Open recorded test transaction ↗</a></div>
+    </section>
+    <section id="live-verification" class="panel" style="margin:20px auto;max-width:1180px;padding:24px" aria-live="polite">
+      <h2>Verify the deployed gate live</h2>
+      <p>Query BSC testnet and verify the signed aggregate totals against its KMS contract. No wallet, signature or gas required. These checks use the deployed demo’s current history: AB, BC and CD.</p>
+      <button id="live-verify-button" class="primary-button" type="button">Verify live BSC evidence</button>
+      <p id="live-status">Not checked in this session.</p>
+      <pre id="live-result" style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px" hidden></pre>
+    </section>
+    <footer><span>Disclosure Gate</span><span>Local rehearsal only · history resets on refresh.</span></footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

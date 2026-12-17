@@ -1,0 +1,119 @@
+{
+  "chainId": 97,
+  "blockNumber": 148929244,
+  "contractAddress": "0x905de015D8D91aa1fa7a8bCB65ef006f99c7B6e8",
+  "deploymentCodePresent": true,
+  "owner": "0x51A3879CD3b61053Ed3Ef2a6496Dc7887B2b0c9E",
+  "initialized": true,
+  "liveReleaseCount": 3,
+  "liveReleases": [
+    {
+      "index": 0,
+      "mask": 3,
+      "handle": "0xad4a9fe9392d5db2ab9cbd8b081f608db95a978adfff00000000000000610600"
+    },
+    {
+      "index": 1,
+      "mask": 6,
+      "handle": "0x81a907c34d22453a8046f2efcaa5f934278af02815ff00000000000000610600"
+    },
+    {
+      "index": 2,
+      "mask": 12,
+      "handle": "0x6e8597ffc1a0f8d8c89c7c9dd2132305ca08690a42ff00000000000000610600"
+    }
+  ],
+  "releaseMatches": [
+    {
+      "mask": 3,
+      "recordedHandle": "0xad4a9fe9392d5db2ab9cbd8b081f608db95a978adfff00000000000000610600",
+      "liveHandle": "0xad4a9fe9392d5db2ab9cbd8b081f608db95a978adfff00000000000000610600",
+      "matches": true
+    },
+    {
+      "mask": 6,
+      "recordedHandle": "0x81a907c34d22453a8046f2efcaa5f934278af02815ff00000000000000610600",
+      "liveHandle": "0x81a907c34d22453a8046f2efcaa5f934278af02815ff00000000000000610600",
+      "matches": true
+    },
+    {
+      "mask": 12,
+      "recordedHandle": "0x6e8597ffc1a0f8d8c89c7c9dd2132305ca08690a42ff00000000000000610600",
+      "liveHandle": "0x6e8597ffc1a0f8d8c89c7c9dd2132305ca08690a42ff00000000000000610600",
+      "matches": true
+    }
+  ],
+  "allRecordedHandlesMatch": true,
+  "proofMatchesRecordedHandles": true,
+  "clearValues": [
+    "110",
+    "100",
+    "120"
+  ],
+  "clearValuesMatchRecordedDecryptions": true,
+  "kmsVerifier": "0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+  "decryptionSignatureValid": true,
+  "decryptionSignatureError": null,
+  "transactionReceipts": [
+    {
+      "label": "Deploy DisclosureGate",
+      "hash": "0xc87c97244c7925ef613b28c3eb0ae5a1537108386049d496d10be1659ca47923",
+      "expectedSuccess": true,
+      "liveStatus": 1,
+      "liveBlock": 148927106,
+      "matches": true
+    },
+    {
+      "label": "Initialize four encrypted amounts",
+      "hash": "0xdeb800a54fcf7b0f306d018b87f999dc32092086b775cae2cdcfbb0b23925148",
+      "expectedSuccess": true,
+      "liveStatus": 1,
+      "liveBlock": 148927149,
+      "matches": true
+    },
+    {
+      "label": "Release AB",
+      "hash": "0x14e78e60943c8caec02ab7f47d611a53a6357fb884ddc5c9fb29f4155663dcff",
+      "expectedSuccess": true,
+      "liveStatus": 1,
+      "liveBlock": 148927161,
+      "matches": true
+    },
+    {
+      "label": "Release BC",
+      "hash": "0x56c177a61b5e5a430ea40258b077991cf3cb4f373fa6acb7a88c3aef48845128",
+      "expectedSuccess": true,
+      "liveStatus": 1,
+      "liveBlock": 148927174,
+      "matches": true
+    },
+    {
+      "label": "Reject AC after AB and BC",
+      "hash": "0x537ed5d68448303a5453a6c6feb6edeecf315f652d0c547d08271462dd49ffb3",
+      "expectedSuccess": false,
+      "liveStatus": 0,
+      "liveBlock": 148927187,
+      "matches": true
+    },
+    {
+      "label": "Release CD",
+      "hash": "0xb2da35edb8ef6eec4247be99a35d1131e38ac38bca41947134c44af10adff90d",
+      "expectedSuccess": true,
+      "liveStatus": 1,
+      "liveBlock": 148927199,
+      "matches": true
+    }
+  ],
+  "allTransactionReceiptsMatch": true,
+  "candidateMask": 5,
+  "currentPreview": {
+    "safe": false,
+    "exposedMask": 15,
+    "redundant": false
+  },
+  "readOnly": true,
+  "negativeControls": {
+    "tamperedCleartextRejected": true,
+    "wrongNetworkRejected": true
+  }
+}

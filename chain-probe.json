@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-17T02:58:10.767Z",
+  "chainId": 97,
+  "rpcUrl": "https://bsc-testnet-dataseed.bnbchain.org",
+  "checks": [
+    {
+      "field": "aclContractAddress",
+      "address": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+      "hasCode": true
+    },
+    {
+      "field": "kmsContractAddress",
+      "address": "0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+      "hasCode": true
+    },
+    {
+      "field": "inputVerifierContractAddress",
+      "address": "0xDd378841F0125656b97818d9d371e1027Df4c424",
+      "hasCode": true
+    }
+  ],
+  "relayerReady": true,
+  "sdk": "@zama-fhe/relayer-sdk 0.4.5 (deprecated compatibility adapter)"
+}

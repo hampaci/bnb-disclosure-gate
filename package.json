@@ -1,0 +1,25 @@
+{
+  "name": "bnb-disclosure-gate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test core.test.js",
+    "compile": "node compile.mjs",
+    "test:evm": "node evm-test.mjs",
+    "test:ui": "node ui.test.mjs",
+    "probe": "node probe-chain.mjs",
+    "demo": "node testnet-demo.mjs"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "0.13.4",
+    "@zama-fhe/relayer-sdk": "0.4.5",
+    "ethers": "6.17.0",
+    "ganache": "7.9.2",
+    "solc": "0.8.30"
+  },
+  "devDependencies": {
+    "jsdom": "27.0.0"
+  }
+}
